@@ -34,7 +34,7 @@ Es una corrida corta (60 s, 100 usuarios) contra la API de ejemplo en la misma m
 
 ## El curso y lo que se trabajó
 
-**Pruebas No Funcionales y Testing Ágil** (Coderhouse, certificado el 24 de diciembre de 2026, entrega final aprobada con 94 %). El [certificado](certificado/Certificado-Pruebas-No-Funcionales-y-Testing-Agil.pdf) está en este repositorio.
+**Pruebas No Funcionales y Testing Ágil** (Coderhouse, certificado en 2026, entrega final aprobada con 94 %). El [certificado](certificado/Certificado-Pruebas-No-Funcionales-y-Testing-Agil.pdf) está en este repositorio.
 
 Temas y entregables del curso (todos aprobados, entre 79 % y 95 %):
 
